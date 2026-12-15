@@ -1,0 +1,9 @@
+{
+  "name": "試養 7 天",
+  "short_name": "試養 7 天",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF6E5",
+  "theme_color": "#FFF6E5",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
