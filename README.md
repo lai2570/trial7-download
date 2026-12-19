@@ -1,4 +1,4 @@
-# 試養 7 天（Prototype）
+# 遇見牠之前（Prototype）
 
 2026 法國皇家 AI for Pets 創新徵件計畫｜負責任的飼主
 
